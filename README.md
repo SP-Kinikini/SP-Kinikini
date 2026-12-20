@@ -1,12 +1,8 @@
-Senior GRC Engineer & Cloud Security Architect
+# GRC Engineering & Cloud Security Architecture Portfolio
 
-**8+ years translating complex regulatory frameworks (SOC 2, PCI DSS v4.0.1, NIST CSF 2.0, NIST SP 800-53, ISO 27001, GDPR) into automated cloud controls, scoped audit boundaries, and developer-friendly remediation workflows.**
+> *All repositories use sanitized, synthetic data and RFC 5737 documentation network ranges. Every repo runs automated CI validation via GitHub Actions.*
 
-I bridge the gap between Governance, Risk & Compliance and Cloud Engineering—replacing static spreadsheets and manual evidence chases with compliance-as-code, infrastructure segmentation, continuous control monitoring (CCM), and automated risk triage.
-
----
-
-### Core Focus & Technical Stack
+### Core Stack & Focus
 - **Compliance & Frameworks:** SOC 2 Type I & II, PCI DSS v4.0.1, NIST CSF 2.0 / SP 800-53, ISO 27001, GDPR, CCPA, PIPEDA
 - **Cloud & Infrastructure:** AWS (IAM, S3, CloudTrail, VPC, Security Groups), Azure, Terraform (HCL)
 - **Automation & Policy-as-Code:** Python (`boto3`, `requests`, `PyYAML`), Checkov, GitHub Actions, REST APIs, JSON/YAML Schema Design, Mermaid.js Architecture
@@ -14,8 +10,7 @@ I bridge the gap between Governance, Risk & Compliance and Cloud Engineering—r
 
 ---
 
-### Featured GRC Engineering Portfolio
-> *All repositories use sanitized, synthetic data and RFC 5737 documentation network ranges. Every repo runs automated CI validation via GitHub Actions.*
+### Featured Repositories
 
 | Repository | Problem Solved | Key Technologies |
 | :--- | :--- | :--- |
@@ -27,8 +22,3 @@ I bridge the gap between Governance, Risk & Compliance and Cloud Engineering—r
 | **[ccm-posture-sla-tracker](https://github.com/SP-Kinikini/ccm-posture-sla-tracker)** | Cross-departmental Continuous Control Monitoring & SLA burn-rate dashboard with stale-telemetry detection and time-bound exceptions. | `Python`, `YAML`, `Markdown`, `CCM` |
 | **[continuous-tprm-api-monitor](https://github.com/SP-Kinikini/continuous-tprm-api-monitor)** | Paginated REST API third-party vendor posture monitor (`Bearer` auth, status codes, `429` backoff) normalizing JSON feeds for CCM ingestion. | `Python`, `REST API`, `requests`, `JSON` |
 | **[enterprise-risk-register-engine](https://github.com/SP-Kinikini/enterprise-risk-register-engine)** | Version-controlled Risk-as-Code engine & standalone interactive HTML dashboard modeling dynamic residual risk, blast radius, and FAIR-inspired ALE. | `Python`, `YAML`, `HTML/JS`, `Risk-as-Code` |
-
----
-
-### Connect
-- **GitHub:** [github.com/SP-Kinikini](https://github.com/SP-Kinikini)
