@@ -1,4 +1,4 @@
-# JR Kinikini | Senior GRC Engineer & Cloud Security Architect
+Senior GRC Engineer & Cloud Security Architect
 
 **8+ years translating complex regulatory frameworks (SOC 2, PCI DSS v4.0.1, NIST CSF 2.0, NIST SP 800-53, ISO 27001, GDPR) into automated cloud controls, scoped audit boundaries, and developer-friendly remediation workflows.**
 
